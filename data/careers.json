@@ -1,0 +1,11 @@
+{
+  "Data Scientist": {
+    "skills": ["Python", "Statistics", "Machine Learning"]
+  },
+  "Graphic Designer": {
+    "skills": ["Illustrator", "Photoshop", "UI/UX"]
+  },
+  "Civil Services": {
+    "skills": ["General Studies", "Current Affairs", "Writing Skills"]
+  }
+}
